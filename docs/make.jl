@@ -14,6 +14,6 @@ makedocs(
     pages = Any[
         "Home" => "index.md",
         "Perurbation Theory" => "PerurbationTheory.md",
-        "WaveFunction" => "WaveFunction.md",
+        "Wave Function" => "WaveFunction.md",
     ],
 )
